@@ -1,0 +1,10 @@
+/Users/muhaimin/programming/parkir-kampung-laut/qprox-simulator/target/debug/deps/ecolor-e4d7427f0467da5f.d: /Users/muhaimin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/lib.rs /Users/muhaimin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/color32.rs /Users/muhaimin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hsva_gamma.rs /Users/muhaimin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hsva.rs /Users/muhaimin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/rgba.rs /Users/muhaimin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hex_color_runtime.rs
+
+/Users/muhaimin/programming/parkir-kampung-laut/qprox-simulator/target/debug/deps/libecolor-e4d7427f0467da5f.rmeta: /Users/muhaimin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/lib.rs /Users/muhaimin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/color32.rs /Users/muhaimin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hsva_gamma.rs /Users/muhaimin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hsva.rs /Users/muhaimin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/rgba.rs /Users/muhaimin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hex_color_runtime.rs
+
+/Users/muhaimin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/lib.rs:
+/Users/muhaimin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/color32.rs:
+/Users/muhaimin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hsva_gamma.rs:
+/Users/muhaimin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hsva.rs:
+/Users/muhaimin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/rgba.rs:
+/Users/muhaimin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hex_color_runtime.rs:

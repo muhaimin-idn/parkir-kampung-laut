@@ -1,0 +1,726 @@
+[2m2026-11-28T00:51:57.675050Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:51:57.677256Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:00.766818Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:00.770352Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:03.868815Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:03.869389Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:06.961480Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:06.965157Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:10.032720Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:10.035440Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:13.110786Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:13.114144Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:16.196081Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:16.198951Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:19.276184Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:19.279866Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:22.367613Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:22.370889Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:25.464210Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:25.467955Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:28.544586Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:28.545770Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:31.615117Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:31.618769Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:34.691579Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:34.695160Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:37.764362Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:37.768806Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:40.855588Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:40.859280Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:43.930708Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:43.933916Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:47.020450Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:47.023443Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:50.106118Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:50.109447Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:53.180571Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:53.183882Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:56.258858Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:56.262001Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:52:59.339516Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:52:59.343224Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:02.431135Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:02.434601Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:05.522768Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:05.527271Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:08.614329Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:08.617645Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:11.713554Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:11.714141Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:14.810999Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:14.814705Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:17.889494Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:17.892590Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:20.964400Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:20.968038Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:24.053602Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:24.056561Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:27.140736Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:27.142595Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:30.220351Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:30.224028Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:33.302367Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:33.305892Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:36.387360Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:36.391275Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:39.468456Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:39.471678Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:42.556208Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:42.560126Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:45.645141Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:45.648072Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:48.738536Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:48.742076Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:51.819017Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:51.822182Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:54.907178Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:54.910830Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:53:57.989848Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:53:57.993006Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:01.069671Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:01.073429Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:04.162709Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:04.163973Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:07.248061Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:07.251558Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:10.349314Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:10.352706Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:13.451661Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:13.454465Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:16.547983Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:16.551528Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:19.628299Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:19.631567Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:22.731314Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:22.734126Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:25.823481Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:25.827264Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:28.911118Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:28.912879Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:31.989146Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:31.992824Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:35.072342Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:35.074444Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:38.160148Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:38.163011Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:41.229890Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:41.231565Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:44.304845Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:44.306071Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:47.372677Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:47.376060Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:50.429028Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:50.431545Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:53.515715Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:53.519208Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:56.587868Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:56.590142Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:54:59.680560Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:54:59.684182Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:02.752031Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:02.755848Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:05.840251Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:05.844421Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:08.932411Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:08.935594Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:11.959813Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:11.963677Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:14.980788Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:14.983435Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:18.001809Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:18.004881Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:21.029728Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:21.032597Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:24.122794Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:24.126346Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:27.211098Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:27.213709Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:30.289887Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:30.293642Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:33.382570Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:33.386250Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:36.468902Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:36.471703Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:39.552352Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:39.555664Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:42.633963Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:42.637435Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:45.701687Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:45.703643Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:48.775562Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:48.777050Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:51.873284Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:51.876807Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:54.949979Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:54.953144Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:55:58.023715Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:55:58.026937Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:01.112234Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:01.116392Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:04.219590Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:04.223245Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:07.306872Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:07.308864Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:10.388215Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:10.389580Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:13.482953Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:13.485936Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:16.565104Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:16.568324Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:19.639449Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:19.643706Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:22.733383Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:22.737170Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:25.828787Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:25.832835Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:28.913567Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:28.916555Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:32.004883Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:32.008889Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:35.084394Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:35.087694Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:38.169525Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:38.173709Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:41.238283Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:41.241737Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:44.262467Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:44.266752Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:47.287313Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:47.291561Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:50.310108Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:50.312893Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:53.332364Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:53.336583Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:56.356308Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:56.359205Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:56:59.381160Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:56:59.384951Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:02.405704Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:02.409567Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:05.429368Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:05.430654Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:08.453427Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:08.456803Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:11.474572Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:11.478026Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:14.495493Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:14.499584Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:17.517808Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:17.521849Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:20.543332Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:20.544620Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:23.566126Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:23.570434Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:26.590292Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:26.594672Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:29.613756Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:29.618052Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:32.633567Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:32.637686Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:35.655529Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:35.659368Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:38.680525Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:38.684609Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:41.704297Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:41.707712Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:44.728388Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:44.732409Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:47.750896Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:47.754616Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:50.774257Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:50.778471Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:53.796196Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:53.799602Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:56.822281Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:56.826371Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:57:59.846017Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:57:59.849866Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:02.869342Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:02.873145Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:05.890276Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:05.894872Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:08.916994Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:08.919174Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:11.955743Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:11.958168Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:15.029959Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:15.033408Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:18.114778Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:18.118656Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:21.190868Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:21.193004Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:24.272890Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:24.274977Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:27.344487Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:27.348461Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:30.405490Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:30.410358Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:33.486340Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:33.488539Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:36.566342Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:36.569734Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:39.640842Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:39.642994Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:42.727858Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:42.730157Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:45.804701Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:45.808536Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:48.883557Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:48.885549Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:51.952506Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:51.954920Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:55.026403Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:55.029083Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:58:58.085671Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:58:58.089966Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:01.176175Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:01.179546Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:04.271611Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:04.274504Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:07.359840Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:07.363526Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:10.433631Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:10.439613Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:13.456503Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:13.459931Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:16.480273Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:16.484286Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:19.510934Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:19.514171Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:22.534174Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:22.537975Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:25.558186Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:25.562187Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:28.581378Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:28.585350Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:31.605050Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:31.609337Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:34.625793Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:34.629156Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:37.648797Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:37.652915Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:40.670452Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:40.673626Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:43.693605Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:43.699018Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:46.716066Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:46.720718Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:49.740960Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:49.745041Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:52.762145Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:52.765959Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:55.785219Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:55.789161Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T00:59:58.808324Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T00:59:58.813223Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:01.831808Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:01.835671Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:04.852576Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:04.855057Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:07.874835Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:07.878677Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:10.901203Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:10.904576Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:13.925375Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:13.928310Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:16.948419Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:16.949898Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:19.971780Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:19.974324Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:22.994866Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:22.998926Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:26.018260Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:26.022485Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:29.042513Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:29.045801Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:32.066106Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:32.069679Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:35.090995Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:35.094181Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:38.113149Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:38.116551Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:41.142961Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:41.146918Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:44.195159Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:44.197927Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:47.219287Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:47.222245Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:50.241210Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:50.243004Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:53.264251Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:53.267910Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:56.287351Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:56.289256Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:00:59.308880Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:00:59.311422Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:02.331517Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:02.335036Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:05.354722Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:05.357823Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:08.377264Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:08.380635Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:11.398929Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:11.401421Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:14.424705Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:14.426205Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:17.447055Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:17.450132Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:20.485925Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:20.490050Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:23.507246Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:23.510709Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:26.529989Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:26.537046Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:29.551416Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:29.555703Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:32.575369Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:32.579164Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:35.608027Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:35.610604Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:38.629068Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:38.631811Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:41.652469Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:41.656416Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:44.679247Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:44.683069Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:47.702557Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:47.706701Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:50.725721Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:50.729345Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:53.750227Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:53.753866Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:56.773112Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:56.776771Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:01:59.797861Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:01:59.803372Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:02.822954Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:02.825657Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:05.861900Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:05.865043Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:08.883705Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:08.885876Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:11.909350Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:11.912999Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:14.943574Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:14.947221Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:17.968863Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:17.971397Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:21.072354Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:21.113569Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:24.109294Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:24.112693Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:27.133083Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:27.135117Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:30.154700Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:30.157967Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:33.177647Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:33.180093Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:36.203152Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:36.204592Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:39.231736Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:39.233108Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:42.254726Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:42.258576Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:45.280832Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:45.283568Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:48.304026Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:48.307683Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:51.328275Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:51.330563Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:54.350708Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:54.352824Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:02:57.375077Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:02:57.378871Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:00.399951Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:00.404159Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:03.423179Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:03.426765Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:06.454074Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:06.456577Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:09.476072Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:09.477823Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:12.503487Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:12.507663Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:15.528591Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:15.533225Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:18.550742Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:18.554982Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:21.578587Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:21.582276Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:24.600976Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:24.604810Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:27.635205Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:27.639483Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:30.661786Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:30.664978Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:33.686172Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:33.688018Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:36.711141Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:36.714035Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:39.764684Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:39.771948Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:42.790039Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:42.793713Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:45.812667Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:45.816231Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:48.833271Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:48.835207Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:51.856445Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:51.861054Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:54.875914Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:54.879104Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:03:57.894706Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:03:57.898484Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:00.917219Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:00.919724Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:03.941625Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:03.945132Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:06.976817Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:06.980725Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:10.011589Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:10.016747Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:13.036104Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:13.039265Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:16.058672Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:16.061611Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:19.081762Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:19.084696Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:22.104516Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:22.107293Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:25.129456Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:25.133570Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:28.154793Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:28.156462Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:31.181423Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:31.184549Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:34.218337Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:34.222142Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:37.241775Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:37.258988Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:40.263501Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:40.266413Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:43.287669Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:43.290892Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:46.309436Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:46.314161Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:49.329584Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:49.333176Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:52.349683Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:52.353363Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:55.372688Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:55.375521Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:04:58.398167Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:04:58.401143Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:01.429586Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:01.434353Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:04.454152Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:04.456714Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:07.477207Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:07.479390Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:10.495168Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:10.497110Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:13.517443Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:13.519084Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:16.542222Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:16.545129Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:19.567835Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:19.571598Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:22.592349Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:22.595246Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:25.617530Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:25.619585Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:28.647624Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:28.649288Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:31.670724Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:31.673622Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:34.691586Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:34.694902Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:37.713414Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:37.715277Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:40.739282Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:40.741127Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:43.767084Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:43.769930Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:46.789363Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:46.792168Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:49.812908Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:49.815883Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:52.835198Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:52.839338Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:55.857208Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:55.861422Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:05:58.881017Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:05:58.884421Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:01.904915Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:01.909234Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:04.928874Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:04.932693Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:07.952768Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:07.956590Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:10.976528Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:10.979982Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:14.000224Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:14.004274Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:17.022798Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:17.026529Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:20.047468Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:20.050865Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:23.068399Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:23.071889Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:26.090659Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:26.094564Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:29.115401Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:29.118841Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:32.140264Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:32.144314Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:35.165655Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:35.167361Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:38.191298Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:38.194517Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:41.213811Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:41.217019Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:44.239837Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:44.243692Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:47.264291Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:47.267487Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:50.286724Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:50.290395Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:53.311413Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:53.315355Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:56.333951Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:56.338235Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:06:59.358001Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:06:59.362086Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:02.383039Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:02.387087Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:05.407829Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:05.411274Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:08.431930Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:08.436174Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:11.455201Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:11.459845Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:14.478366Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:14.482112Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:17.502030Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:17.503973Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:20.525576Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:20.528638Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:23.548614Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:23.551564Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:26.568754Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:26.570808Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:29.592149Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:29.595575Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:32.616039Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:32.618405Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:35.638109Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:35.641627Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:38.662038Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:38.664480Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:41.686978Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:41.689931Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:44.713922Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:44.718533Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:47.736886Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:47.740526Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:50.763713Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:50.766871Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:53.788292Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:53.792823Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:56.814421Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:56.817713Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:07:59.841615Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:07:59.845579Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:02.863581Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:02.865801Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:05.888104Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:05.891853Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:08.912545Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:08.916029Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:11.936381Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:11.939892Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:14.962345Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:14.966487Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:17.987142Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:17.991752Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:21.009134Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:21.012322Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:24.033882Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:24.037718Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:27.056214Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:27.059876Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:30.080478Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:30.089310Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:33.103013Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:33.106942Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:36.127388Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:36.132185Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:39.154054Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:39.156600Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:42.178112Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:42.179657Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:45.202697Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:45.204853Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:48.229525Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:48.232927Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:51.251523Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:51.256994Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:54.276760Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:54.280748Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:08:57.298670Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:08:57.300642Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:00.322091Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:00.326950Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:03.346886Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:03.350595Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:06.368956Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:06.373061Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:09.392524Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:09.398398Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:12.417652Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:12.421747Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:15.440994Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:15.444630Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:18.462803Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:18.467152Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:21.489128Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:21.492932Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:24.512951Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:24.516939Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:27.537165Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:27.539325Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:30.562713Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:30.567021Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:33.586488Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:33.589457Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:36.610296Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:36.611851Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:39.635170Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:39.639236Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:42.658923Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:42.663153Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:45.682848Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:45.687021Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:48.709026Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:48.712794Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:51.730855Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:51.734745Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:54.754901Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:54.758966Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:09:57.776294Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:09:57.779404Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:10:00.800980Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:10:00.804936Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:10:03.825414Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:10:03.828422Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:10:06.848575Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:10:06.852711Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:10:09.874600Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:10:09.878280Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:10:12.897125Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:10:12.901113Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:10:15.949030Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:10:15.952737Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
+[2m2026-11-28T01:10:19.025239Z[0m [33m WARN[0m Port serial Ureka belum diatur
+[2m2026-11-28T01:10:19.028771Z[0m [33m WARN[0m pembaca dengan pabrikan 'acr' tidak ditemukan
